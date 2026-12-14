@@ -1,10 +1,10 @@
-# Versa
+# Versaa
 
 Protótipo web responsivo para celular que transforma uma ideia em um rascunho de letra e uma sugestão musical separada.
 
 ## Recursos
 
-- Formatos com versa, refrão e ponte.
+- Formatos com versaa, refrão e ponte.
 - Sugestões de tom, andamento e acordes por estilo.
 - Guia simples de notas sintetizada no navegador.
 - Cópia e exportação do rascunho em texto.
